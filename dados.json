@@ -1,7 +1,28 @@
 {
     "repo":  "raulmenezesrmrm-pixel/INSTEAD-builds",
-    "latest":  "1.43",
+    "latest":  "1.44",
     "versions":  [
+                     {
+                         "v":  "1.44",
+                         "date":  "2026-11-30",
+                         "windows":  {
+                                         "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.44/INSTEAD_1.44_windows_setup.exe",
+                                         "mb":  1317
+                                     },
+                         "mac":  {
+                                     "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.44/INSTEAD_1.44_mac.zip",
+                                     "mb":  1349
+                                 },
+                         "notes_pt":  [
+                                          "Começo da campanha: tela de carregamento antes da cutscene de abertura, que agora roda sem travar.",
+                                          "Porcentagem em todas as telas de carregamento.",
+                                          "Roda de armas: segure Tab para escolher a arma com câmera lenta.",
+                                          "Bichos da sala em diante bem mais fortes, rápidos e perigosos.",
+                                          "Cozinha: um novo segredo para descobrir.",
+                                          "Gato: pulo mais controlado perto das bancadas e sem empacar na escada.",
+                                          "Correções: atalhos indevidos fechados na sala e na escada."
+                                      ]
+                     },
                      {
                          "v":  "1.43",
                          "date":  "2026-11-25",
@@ -13,6 +34,8 @@
                                      "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.43/INSTEAD_1.43_mac.zip",
                                      "mb":  1345
                                  },
+                         "title_pt":  "Mais da casa, mosquitos na cozinha e menu novo",
+                         "title_en":  "More of the house, kitchen flies and a new menu",
                          "notes_pt":  [
                                           "Mais da casa: novas áreas depois da cozinha, com novos segredos para descobrir.",
                                           "Cozinha: mosquitos voando em volta da comida velha.",
@@ -23,8 +46,6 @@
                                           "Online: bots se mexem mais suave para quem entrou na partida.",
                                           "Correções: corda sobe uma prateleira por vez nas estantes, atalhos indevidos fechados."
                                       ],
-                         "title_pt":  "Mais da casa, mosquitos na cozinha e menu novo",
-                         "title_en":  "More of the house, kitchen flies and a new menu",
                          "notes_en":  [
                                           "More of the house: new areas past the kitchen, with new secrets to find.",
                                           "Kitchen: flies buzzing around the old food.",
