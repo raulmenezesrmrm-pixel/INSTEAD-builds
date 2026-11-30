@@ -21,6 +21,17 @@
                                           "Cozinha: um novo segredo para descobrir.",
                                           "Gato: pulo mais controlado perto das bancadas e sem empacar na escada.",
                                           "Correções: atalhos indevidos fechados na sala e na escada."
+                                      ],
+                         "title_pt":  "Abertura sem travar, roda de armas e bichos mais fortes",
+                         "title_en":  "Smooth opening, weapon wheel and tougher bugs",
+                         "notes_en":  [
+                                          "Campaign start: a loading screen before the opening cutscene, which now plays without stuttering.",
+                                          "Percentage on every loading screen.",
+                                          "Weapon wheel: hold Tab to pick your weapon in slow motion.",
+                                          "Creatures from the living room onward are much tougher, faster and more dangerous.",
+                                          "Kitchen: a new secret to discover.",
+                                          "Cat: more controlled jumps near the counters and no more getting stuck on the stairs.",
+                                          "Fixes: unintended shortcuts closed in the living room and on the stairs."
                                       ]
                      },
                      {
