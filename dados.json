@@ -1,7 +1,24 @@
 {
     "repo":  "raulmenezesrmrm-pixel/INSTEAD-builds",
-    "latest":  "1.45",
+    "latest":  "1.46",
     "versions":  [
+                     {
+                         "v":  "1.46",
+                         "date":  "2026-12-01",
+                         "windows":  {
+                                         "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.46/INSTEAD_1.46_windows_setup.exe",
+                                         "mb":  1317
+                                     },
+                         "mac":  {
+                                     "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.46/INSTEAD_1.46_mac.zip",
+                                     "mb":  1332
+                                 },
+                         "notes_pt":  [
+                                          "Lixeira do banheiro mais clara de usar.",
+                                          "Atualizações assinadas digitalmente.",
+                                          "Partidas online mais protegidas contra trapaças."
+                                      ]
+                     },
                      {
                          "v":  "1.45",
                          "date":  "2026-12-01",
@@ -13,6 +30,8 @@
                                      "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.45/INSTEAD_1.45_mac.zip",
                                      "mb":  1349
                                  },
+                         "title_pt":  "Correções de quem testou: mira, saves, corda e lanterna",
+                         "title_en":  "Playtest fixes: crosshair, saves, rope and flashlight",
                          "notes_pt":  [
                                           "Cozinha: os bichos do segredo não somem nem ficam presos na parede.",
                                           "Gato: parado, vira no lugar com a animação de virar.",
@@ -23,8 +42,6 @@
                                           "Lanterna: brilho mais fraco no escuro, para enxergar melhor.",
                                           "Windows: o instalador sempre cria o atalho do menu Iniciar (o jogo aparece na busca)."
                                       ],
-                         "title_pt":  "Correções de quem testou: mira, saves, corda e lanterna",
-                         "title_en":  "Playtest fixes: crosshair, saves, rope and flashlight",
                          "notes_en":  [
                                           "Kitchen: the secret\u0027s creatures no longer vanish or get stuck against the wall.",
                                           "Cat: when standing still, it turns in place with its turning animation.",
