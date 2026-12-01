@@ -13,10 +13,19 @@
                                      "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.46/INSTEAD_1.46_mac.zip",
                                      "mb":  1332
                                  },
+                         "title_pt":  "Mais segurança: atualizações assinadas e online protegido",
+                         "title_en":  "More security: signed updates and a safer online",
                          "notes_pt":  [
-                                          "Lixeira do banheiro mais clara de usar.",
-                                          "Atualizações assinadas digitalmente.",
-                                          "Partidas online mais protegidas contra trapaças."
+                                          "Banheiro: um certo lugar apertado ficou mais claro de usar.",
+                                          "Atualizações assinadas digitalmente: o jogo só instala o que vem do INSTEAD.",
+                                          "Partidas online mais protegidas contra trapaças.",
+                                          "Novos termos de uso no site."
+                                      ],
+                         "notes_en":  [
+                                          "Bathroom: a certain tight spot is now clearer to use.",
+                                          "Digitally signed updates: the game only installs what comes from INSTEAD.",
+                                          "Online matches better protected against cheating.",
+                                          "New terms of use on the website."
                                       ]
                      },
                      {
