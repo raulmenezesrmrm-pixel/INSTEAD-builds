@@ -14,15 +14,26 @@
                                      "mb":  1349
                                  },
                          "notes_pt":  [
-                                          "Baratas da gaveta da cozinha não somem nem ficam presas na parede.",
-                                          "Gato montado vira parado no lugar, com a animação de virar.",
+                                          "Cozinha: os bichos do segredo não somem nem ficam presos na parede.",
+                                          "Gato: parado, vira no lugar com a animação de virar.",
                                           "A mira não some mais ao trocar de arma com a granada na mão.",
-                                          "Chave de latão do rato aparece no inventário.",
+                                          "Inventário: a chave que faltava agora aparece.",
                                           "Bichos mortos não voltam mais ao carregar o save.",
-                                          "A corda não desce mais atrás do sofá.",
-                                          "Subir de corda nos vasos de planta não trava mais.",
-                                          "Brilho da lanterna mais fraco no escuro.",
-                                          "O instalador sempre cria o atalho do menu Iniciar."
+                                          "Corda: não desce mais atrás do sofá e não trava mais subindo nos vasos de planta.",
+                                          "Lanterna: brilho mais fraco no escuro, para enxergar melhor.",
+                                          "Windows: o instalador sempre cria o atalho do menu Iniciar (o jogo aparece na busca)."
+                                      ],
+                         "title_pt":  "Correções de quem testou: mira, saves, corda e lanterna",
+                         "title_en":  "Playtest fixes: crosshair, saves, rope and flashlight",
+                         "notes_en":  [
+                                          "Kitchen: the secret\u0027s creatures no longer vanish or get stuck against the wall.",
+                                          "Cat: when standing still, it turns in place with its turning animation.",
+                                          "The crosshair no longer disappears when switching weapons with a grenade in hand.",
+                                          "Inventory: the missing key now shows up.",
+                                          "Dead creatures no longer come back when loading a save.",
+                                          "Rope: no longer drops behind the sofa and no longer gets stuck climbing plant pots.",
+                                          "Flashlight: softer glow in the dark, so you can see better.",
+                                          "Windows: the installer always creates the Start menu shortcut (the game shows up in search)."
                                       ]
                      },
                      {
