@@ -1,7 +1,30 @@
 {
     "repo":  "raulmenezesrmrm-pixel/INSTEAD-builds",
-    "latest":  "1.44",
+    "latest":  "1.45",
     "versions":  [
+                     {
+                         "v":  "1.45",
+                         "date":  "2026-12-01",
+                         "windows":  {
+                                         "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.45/INSTEAD_1.45_windows_setup.exe",
+                                         "mb":  1317
+                                     },
+                         "mac":  {
+                                     "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.45/INSTEAD_1.45_mac.zip",
+                                     "mb":  1349
+                                 },
+                         "notes_pt":  [
+                                          "Baratas da gaveta da cozinha não somem nem ficam presas na parede.",
+                                          "Gato montado vira parado no lugar, com a animação de virar.",
+                                          "A mira não some mais ao trocar de arma com a granada na mão.",
+                                          "Chave de latão do rato aparece no inventário.",
+                                          "Bichos mortos não voltam mais ao carregar o save.",
+                                          "A corda não desce mais atrás do sofá.",
+                                          "Subir de corda nos vasos de planta não trava mais.",
+                                          "Brilho da lanterna mais fraco no escuro.",
+                                          "O instalador sempre cria o atalho do menu Iniciar."
+                                      ]
+                     },
                      {
                          "v":  "1.44",
                          "date":  "2026-11-30",
@@ -13,6 +36,8 @@
                                      "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.44/INSTEAD_1.44_mac.zip",
                                      "mb":  1349
                                  },
+                         "title_pt":  "Abertura sem travar, roda de armas e bichos mais fortes",
+                         "title_en":  "Smooth opening, weapon wheel and tougher bugs",
                          "notes_pt":  [
                                           "Começo da campanha: tela de carregamento antes da cutscene de abertura, que agora roda sem travar.",
                                           "Porcentagem em todas as telas de carregamento.",
@@ -22,8 +47,6 @@
                                           "Gato: pulo mais controlado perto das bancadas e sem empacar na escada.",
                                           "Correções: atalhos indevidos fechados na sala e na escada."
                                       ],
-                         "title_pt":  "Abertura sem travar, roda de armas e bichos mais fortes",
-                         "title_en":  "Smooth opening, weapon wheel and tougher bugs",
                          "notes_en":  [
                                           "Campaign start: a loading screen before the opening cutscene, which now plays without stuttering.",
                                           "Percentage on every loading screen.",
