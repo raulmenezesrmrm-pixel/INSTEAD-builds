@@ -1,7 +1,24 @@
 {
     "repo":  "raulmenezesrmrm-pixel/INSTEAD-builds",
-    "latest":  "1.46",
+    "latest":  "1.47",
     "versions":  [
+                     {
+                         "v":  "1.47",
+                         "date":  "2026-12-06",
+                         "windows":  {
+                                         "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.47/INSTEAD_1.47_windows_setup.exe",
+                                         "mb":  1317
+                                     },
+                         "mac":  {
+                                     "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.47/INSTEAD_1.47_mac.zip",
+                                     "mb":  1332
+                                 },
+                         "notes_pt":  [
+                                          "Survival em tela dividida de volta ao menu.",
+                                          "Seletor rápido de armas (Tab) melhorado.",
+                                          "Baratas da sala com menos vida."
+                                      ]
+                     },
                      {
                          "v":  "1.46",
                          "date":  "2026-12-01",
