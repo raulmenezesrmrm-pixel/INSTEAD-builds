@@ -13,10 +13,21 @@
                                      "url":  "https://github.com/raulmenezesrmrm-pixel/INSTEAD-builds/releases/download/v1.47/INSTEAD_1.47_mac.zip",
                                      "mb":  1332
                                  },
+                         "title_pt":  "Tela dividida de volta e seletor de armas melhorado",
+                         "title_en":  "Split screen is back and a better weapon wheel",
                          "notes_pt":  [
-                                          "Survival em tela dividida de volta ao menu.",
-                                          "Seletor rápido de armas (Tab) melhorado.",
-                                          "Baratas da sala com menos vida."
+                                          "Survival: ao escolher, o jogo pergunta single player ou tela dividida (2 jogadores no mesmo PC).",
+                                          "Seletor rápido de armas (Tab): abre segurando meio segundo, ficou menor, mais nítido e aparece com fade.",
+                                          "Arma escolhida no seletor rápido recarrega antes de usar.",
+                                          "Baratas da sala com metade da vida.",
+                                          "Cozinha: um certo segredo ficou mais fácil de alcançar."
+                                      ],
+                         "notes_en":  [
+                                          "Survival: when you pick it, the game asks single player or split screen (2 players on the same PC).",
+                                          "Quick weapon wheel (Tab): opens after holding for half a second, is smaller, sharper and fades in.",
+                                          "A weapon picked on the quick wheel reloads before you can use it.",
+                                          "Living room roaches have half the health.",
+                                          "Kitchen: a certain secret is now easier to reach."
                                       ]
                      },
                      {
